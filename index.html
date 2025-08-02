@@ -1,0 +1,1060 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueQor - Smart Water Systems</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=Urbanist:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+  background-color: var(--color-white);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.site-header__container {
+  max-width: 1408px;
+  margin: 0 auto;
+  padding: 0 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.site-header__logo {
+  width: 185px;
+  height: auto;
+}
+.site-header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site-header__nav-list a {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-text);
+  transition: color 0.3s ease;
+}
+.site-header__nav-list a:hover {
+  color: var(--color-primary);
+}
+.site-header__mobile-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+@media (max-width: 1024px) {
+  .site-header__container {
+    padding: 0 32px;
+  }
+  .site-header__nav {
+    display: none; /* Simple hide for now, JS needed for toggle */
+  }
+  .site-header__mobile-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .site-header__mobile-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-text);
+  }
+}
+@media (max-width: 768px) {
+    .site-header__actions {
+        display: none;
+    }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  background-image: url('images/f1c80eed49909623efd3bf9ed77f9e6e043c8008.png');
+  background-size: cover;
+  background-position: center;
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  min-height: 828px;
+}
+.hero-section__container {
+  display: flex;
+}
+.hero-section__content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 560px;
+}
+.hero-section__title {
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.hero-section__subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 560px;
+}
+.hero-section__actions {
+  display: flex;
+  gap: 16px;
+}
+@media (max-width: 1024px) {
+  .hero-section {
+    min-height: 70vh;
+    padding: 80px 0;
+  }
+  .hero-section__title {
+    font-size: 52px;
+  }
+}
+@media (max-width: 768px) {
+  .hero-section__title {
+    font-size: 44px;
+  }
+  .hero-section__subtitle {
+    font-size: 16px;
+  }
+  .hero-section__actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* CSS for section section:features-intro */
+.features-intro-section {
+  background-color: var(--color-bg-light);
+  text-align: center;
+}
+.features-intro-section__header {
+  margin-bottom: 80px;
+}
+.features-intro-section__title {
+  font-size: 44px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  max-width: 768px;
+  margin: 0 auto;
+}
+.features-intro-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.feature-card__icon {
+  width: 48px;
+  height: 48px;
+}
+.feature-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.feature-card__title {
+  font-size: 28px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+.feature-card__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .features-intro-section__grid {
+    grid-template-columns: 1fr;
+  }
+  .features-intro-section__title {
+    font-size: 36px;
+  }
+}
+
+/* CSS for section section:about */
+.about-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.about-section__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+.about-section__title {
+  font-size: 44px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.about-section__description {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.about-section__image {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .about-section__content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .about-section__title {
+    font-size: 36px;
+  }
+}
+
+/* CSS for section section:technology */
+.technology-section {
+  background-color: var(--color-bg-light);
+}
+.technology-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.technology-section__header {
+  max-width: 768px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.technology-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.technology-section__subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.technology-section__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.tech-item__icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+.tech-item__title {
+  font-size: 28px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+.tech-item__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 1024px) {
+  .technology-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
+  }
+}
+@media (max-width: 768px) {
+  .technology-section__title {
+    font-size: 44px;
+  }
+}
+@media (max-width: 580px) {
+  .technology-section__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CSS for section section:solutions */
+.solutions-section {
+  background-color: var(--color-bg-grey);
+}
+.solutions-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.solutions-section__header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.solutions-section__header-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.solutions-section__tagline {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.solutions-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.solutions-section__description {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.solutions-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.solution-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.solution-card__icon {
+  width: 48px;
+  height: 48px;
+}
+.solution-card__title {
+  font-size: 36px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.solution-card__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 1024px) {
+  .solutions-section__header {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .solutions-section__grid {
+    grid-template-columns: 1fr;
+  }
+  .solutions-section__title {
+    font-size: 44px;
+  }
+}
+
+/* CSS for section section:grid-info */
+.grid-info-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.grid-info-section__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.grid-info-section__col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.grid-info-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.grid-info-section__text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.grid-info-section__list {
+  display: flex;
+  gap: 24px;
+}
+.grid-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+.grid-info-item__icon {
+  width: 48px;
+  height: 48px;
+}
+.grid-info-item__title {
+  font-size: 22px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+.grid-info-item__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.grid-info-section__image {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 1024px) {
+  .grid-info-section__content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .grid-info-section__title {
+    font-size: 44px;
+  }
+}
+@media (max-width: 580px) {
+  .grid-info-section__list {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:use-cases */
+.use-cases-section {
+  background-color: var(--color-bg-light);
+}
+.use-cases-section__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.use-cases-section__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.use-cases-section__icon {
+  width: 80px;
+  height: 80px;
+}
+.use-cases-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.use-cases-section__text {
+  font-size: 18px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+.use-cases-section__image {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 1024px) {
+  .use-cases-section__container {
+    grid-template-columns: 1fr;
+  }
+  .use-cases-section__image-wrapper {
+    order: -1;
+  }
+  .use-cases-section__title {
+    font-size: 44px;
+  }
+}
+
+/* CSS for section section:revolution */
+.revolution-section {
+  background-color: var(--color-bg-grey);
+}
+.revolution-section__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.revolution-section__image {
+  border-radius: 16px;
+  width: 100%;
+}
+.revolution-section__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.revolution-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.revolution-section__text {
+  font-size: 18px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+.revolution-section__list {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+}
+.revolution-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.revolution-item__title {
+  font-size: 22px;
+  line-height: 1.4;
+}
+.revolution-item__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 1024px) {
+  .revolution-section__container {
+    grid-template-columns: 1fr;
+  }
+  .revolution-section__title {
+    font-size: 44px;
+  }
+}
+@media (max-width: 580px) {
+  .revolution-section__list {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:intelligence */
+.intelligence-section__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.intelligence-section__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.intelligence-section__tagline {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.intelligence-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.intelligence-section__text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.intelligence-section__list {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+}
+.intelligence-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.intelligence-item__icon {
+  width: 48px;
+  height: 48px;
+}
+.intelligence-item__title {
+  font-size: 22px;
+  line-height: 1.4;
+}
+.intelligence-item__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.intelligence-section__image {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 1024px) {
+  .intelligence-section__container {
+    grid-template-columns: 1fr;
+  }
+  .intelligence-section__image-wrapper {
+    order: -1;
+  }
+  .intelligence-section__title {
+    font-size: 44px;
+  }
+}
+@media (max-width: 580px) {
+  .intelligence-section__list {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:cta */
+.cta-section {
+  background-color: var(--color-bg-grey);
+}
+.cta-section__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  text-align: center;
+}
+.cta-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 768px) {
+  .cta-section__title {
+    font-size: 44px;
+  }
+}
+
+/* CSS for section section:contact */
+.contact-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact-section__header {
+  max-width: 768px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-section__tagline {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.contact-section__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.contact-section__subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.contact-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-card__icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+.contact-card__title {
+  font-size: 36px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.contact-card__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.contact-card__link {
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: underline;
+  margin-top: 8px;
+}
+@media (max-width: 1024px) {
+  .contact-section__grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-section__title {
+    font-size: 44px;
+  }
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  background-color: var(--color-bg-light);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.site-footer .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.site-footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.site-footer__logo {
+  width: 218px;
+  height: auto;
+}
+.site-footer__nav {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.site-footer__nav a {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.site-footer__social {
+  display: flex;
+  gap: 12px;
+}
+.site-footer__bottom {
+  border-top: 1px solid rgba(13, 3, 0, 0.15);
+  padding-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+.site-footer__credits {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+@media (max-width: 1024px) {
+  .site-footer__top {
+    flex-direction: column;
+  }
+}
+@media (max-width: 768px) {
+  .site-footer__credits {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+  <div class="site-header__container">
+    <a href="#" class="site-header__logo-link">
+      <img src="images/05f0dddd9178482ea00445cc05fbb7a0f04250b4.png" alt="BlueQor Logo" class="site-header__logo">
+    </a>
+    <nav class="site-header__nav">
+      <ul class="site-header__nav-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">Why BlueQor</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#use-cases">Use Cases</a></li>
+        <li><a href="#">Link Three</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <a href="#contact" class="btn btn--primary">Contact Us</a>
+    </div>
+    <button class="site-header__mobile-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+  </div>
+</header>
+<section id="hero" class="hero-section">
+  <div class="container hero-section__container">
+    <div class="hero-section__content">
+      <h1 class="hero-section__title">Water Systems So Smart, They Make Filters Look Like Fraud</h1>
+      <p class="hero-section__subtitle">Outdated filters often miss contaminants, clog frequently, and generate plastic waste. BlueQor delivers clean water through smarter, self-cleaning systems — no cartridges, no compromises</p>
+      <div class="hero-section__actions">
+        <a href="#technology" class="btn btn--secondary">Learn More</a>
+        <a href="#revolution" class="btn btn--secondary-outline">Join</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="features-intro" class="section features-intro-section">
+  <div class="container">
+    <div class="features-intro-section__header">
+      <h2 class="features-intro-section__title">The Future of Water Isn’t Filters.<br>It’s Intelligence.</h2>
+    </div>
+    <div class="features-intro-section__grid">
+      <article class="feature-card">
+        <img src="images/9203_62031.svg" alt="Water Icon" class="feature-card__icon">
+        <div class="feature-card__content">
+          <h3 class="feature-card__title">Smarter Water Starts Here</h3>
+          <p class="feature-card__text">Self-cleaning systems. No filters to replace. Just plug in and purify</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <img src="images/9203_62035.svg" alt="Filter Icon" class="feature-card__icon">
+        <div class="feature-card__content">
+          <h3 class="feature-card__title">Beyond Filtration</h3>
+          <p class="feature-card__text">Real-time water insights. Precision tech that thinks while it cleans.</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <img src="images/9203_62039.svg" alt="Group Icon" class="feature-card__icon">
+        <div class="feature-card__content">
+          <h3 class="feature-card__title">Join the Shift</h3>
+          <p class="feature-card__text">Help us bring clean, intelligent water access to every home and building.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="about" class="section about-section">
+  <div class="container">
+    <div class="about-section__content">
+      <div class="about-section__text-column">
+        <h2 class="about-section__title">The Company Fixing a $30B Industry with Zero Cartridges</h2>
+      </div>
+      <div class="about-section__text-column">
+        <p class="about-section__description">Filters are a broken business model. We build systems that remove the waste, literally and financially. Our tech eliminates replacements, reduces contamination risk, and powers real-time water intelligence.</p>
+      </div>
+    </div>
+    <div class="about-section__image-wrapper">
+      <img src="images/d254c746dc0e26a8f426f972b07d61635aa102d8.png" alt="BlueQor internal technology" class="about-section__image">
+    </div>
+  </div>
+</section>
+<section id="technology" class="section technology-section">
+  <div class="container">
+    <div class="technology-section__header">
+      <h2 class="technology-section__title">Where Filters Fail, BlueQor Begins</h2>
+      <p class="technology-section__subtitle">Our systems utilize cutting-edge acoustic purification technology to ensure the highest quality water. Experience the future of water purification that is efficient and sustainable.</p>
+    </div>
+    <div class="technology-section__grid">
+      <article class="tech-item">
+        <img src="images/9203_62382.svg" alt="" class="tech-item__icon">
+        <h3 class="tech-item__title">Acoustic Purification</h3>
+        <p class="tech-item__text">Engineered for precision. Built to last.</p>
+      </article>
+      <article class="tech-item">
+        <img src="images/9203_62386.svg" alt="" class="tech-item__icon">
+        <h3 class="tech-item__title">Self-Cleaning Cores</h3>
+        <p class="tech-item__text">Say goodbye to replacements and monthly maintenance</p>
+      </article>
+      <article class="tech-item">
+        <img src="images/9203_62390.svg" alt="" class="tech-item__icon">
+        <h3 class="tech-item__title">Modular Applications</h3>
+        <p class="tech-item__text">From kitchen taps to buildings, one core powers them all.</p>
+      </article>
+      <article class="tech-item">
+        <img src="images/9203_62394.svg" alt="" class="tech-item__icon">
+        <h3 class="tech-item__title">Live Monitoring</h3>
+        <p class="tech-item__text">Stay in control with BlueQor Source data and diagnostics.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="solutions" class="section solutions-section">
+  <div class="container">
+    <div class="solutions-section__header">
+      <div class="solutions-section__header-col">
+        <span class="solutions-section__tagline">Innovative</span>
+        <h2 class="solutions-section__title">Revolutionizing Water Systems for Every Need</h2>
+      </div>
+      <div class="solutions-section__header-col">
+        <p class="solutions-section__description">At BlueQor, we offer cutting-edge water purification solutions tailored for diverse environments. Our systems are designed for efficiency and sustainability, ensuring clean water access without the hassle of traditional filters. Experience the future of water management with our intelligent technology.</p>
+      </div>
+    </div>
+    <div class="solutions-section__grid">
+      <article class="solution-card">
+        <img src="images/9203_62480.svg" alt="" class="solution-card__icon">
+        <h3 class="solution-card__title">Product Lines That Adapt</h3>
+        <p class="solution-card__text">Explore solutions for homes, clinics, agriculture, and infrastructure.</p>
+      </article>
+      <article class="solution-card">
+        <img src="images/9203_62484.svg" alt="" class="solution-card__icon">
+        <h3 class="solution-card__title">Zero-Waste Home Water</h3>
+        <p class="solution-card__text">Discover how BlueQor Home™ delivers high-performance, filter-free water.</p>
+      </article>
+      <article class="solution-card">
+        <img src="images/9203_62488.svg" alt="" class="solution-card__icon">
+        <h3 class="solution-card__title">Crisis-Ready Tools</h3>
+        <p class="solution-card__text">Field kits built for military, NGO, and off-grid operations.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="grid-info" class="section grid-info-section">
+  <div class="container">
+    <div class="grid-info-section__content">
+      <div class="grid-info-section__col">
+        <h2 class="grid-info-section__title">Water Is the Next Energy<br><br>We're Building the Grid</h2>
+      </div>
+      <div class="grid-info-section__col">
+        <p class="grid-info-section__text">Traditional filters and cartridges are a thing of the past. BlueQor's innovative systems provide reliable, real-time water purification without the hassle.</p>
+        <div class="grid-info-section__list">
+          <div class="grid-info-item">
+            <img src="images/9203_62824.svg" alt="" class="grid-info-item__icon">
+            <h3 class="grid-info-item__title">Smart Solutions</h3>
+            <p class="grid-info-item__text">Experience self-cleaning technology and long-lasting performance with no replacements needed.</p>
+          </div>
+          <div class="grid-info-item">
+            <img src="images/9203_62828.svg" alt="" class="grid-info-item__icon">
+            <h3 class="grid-info-item__title">Built to Last</h3>
+            <p class="grid-info-item__text">Our systems ensure clean, safe water with minimal maintenance and maximum efficiency.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-info-section__image-wrapper">
+      <img src="images/2f31073292c816dd4283a267bd3c02430b4219b7.png" alt="Abstract network of water or energy" class="grid-info-section__image">
+    </div>
+  </div>
+</section>
+<section id="use-cases" class="section use-cases-section">
+  <div class="container use-cases-section__container">
+    <div class="use-cases-section__content">
+      <img src="images/9203_62862.svg" alt="" class="use-cases-section__icon">
+      <h2 class="use-cases-section__title">Innovative Use Cases</h2>
+      <p class="use-cases-section__text">
+        Smart Water Solutions for the Real World<br><br>
+        1. Homes: Plug-in, filterless countertop units<br>
+        2. Hotels: Closed-loop water reuse for guest areas and kitchens<br>
+        3. Clinics: Diagnostic-grade water, no bottled waste<br>
+        4. Restaurants: Purification at source — no backflow, no downtime<br>
+        5. Field Ops: Portable disinfection and water assurance in any terrain
+      </p>
+    </div>
+    <div class="use-cases-section__image-wrapper">
+      <img src="images/987bb0a8a43a7b9c43eafd9ffcc14e0de6ecf222.png" alt="Collage of use cases for smart water systems" class="use-cases-section__image">
+    </div>
+  </div>
+</section>
+<section id="revolution" class="section revolution-section">
+  <div class="container revolution-section__container">
+    <div class="revolution-section__image-wrapper">
+      <img src="images/0b43613b18e28718c664967a18c6985f7efd2022.png" alt="Digital illustration of a handshake over a city grid" class="revolution-section__image">
+    </div>
+    <div class="revolution-section__content">
+      <h2 class="revolution-section__title">Become a Part of the BlueQor Revolution</h2>
+      <p class="revolution-section__text">This Isn’t a Product. It’s a Platform.<br><br>We’re forming partnerships with operators, funders, and first-movers. If you're building housing, health systems, farms, or off-grid infrastructure — let’s build together.</p>
+      <div class="revolution-section__list">
+        <div class="revolution-item">
+          <h3 class="revolution-item__title">Pilot Customers</h3>
+          <p class="revolution-item__text">We seek early adopters to test our groundbreaking water systems.</p>
+        </div>
+        <div class="revolution-item">
+          <h3 class="revolution-item__title">Strategic Partners</h3>
+          <p class="revolution-item__text">Collaborate with us in health, housing, food, and agri-tech sectors.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="intelligence" class="section intelligence-section">
+  <div class="container intelligence-section__container">
+    <div class="intelligence-section__content">
+      <span class="intelligence-section__tagline">Intelligence</span>
+      <h2 class="intelligence-section__title">Water Intelligence, Not Just Water Access</h2>
+      <p class="intelligence-section__text">BlueQor systems sense, adapt, and respond. Every drop is tracked. Every anomaly flagged. This is smart infrastructure for a world that can’t afford blind spots.</p>
+      <div class="intelligence-section__list">
+        <div class="intelligence-item">
+          <img src="images/9203_63232.svg" alt="" class="intelligence-item__icon">
+          <h3 class="intelligence-item__title">Trackable Solutions</h3>
+          <p class="intelligence-item__text">Experience the future of water management with our innovative, intelligent systems.</p>
+        </div>
+        <div class="intelligence-item">
+          <img src="images/9203_63236.svg" alt="" class="intelligence-item__icon">
+          <h3 class="intelligence-item__title">Real-time Feedback</h3>
+          <p class="intelligence-item__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros.</p>
+        </div>
+      </div>
+    </div>
+    <div class="intelligence-section__image-wrapper">
+      <img src="images/c5e23a9c9eaa786afaeeebf04a5c3d60329a6fb4.png" alt="A smart water monitoring device on a kitchen counter" class="intelligence-section__image">
+    </div>
+  </div>
+</section>
+<section id="cta" class="section cta-section">
+  <div class="container cta-section__container">
+    <h2 class="cta-section__title">Let's Build the Future Together</h2>
+    <a href="#contact" class="btn btn--primary">Talk to the Team</a>
+  </div>
+</section>
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="contact-section__header">
+      <span class="contact-section__tagline">Connect</span>
+      <h2 class="contact-section__title">Get in Touch</h2>
+      <p class="contact-section__subtitle">We’d love to hear from you!</p>
+    </div>
+    <div class="contact-section__grid">
+      <article class="contact-card">
+        <img src="images/9203_63259.svg" alt="" class="contact-card__icon">
+        <h3 class="contact-card__title">Email</h3>
+        <p class="contact-card__text">Reach out for inquiries or support anytime.</p>
+        <a href="mailto:founder@blueqor.com" class="contact-card__link">founder@blueqor.com</a>
+      </article>
+      <article class="contact-card">
+        <img src="images/9203_63267.svg" alt="" class="contact-card__icon">
+        <h3 class="contact-card__title">Let’s Talk</h3>
+        <p class="contact-card__text">We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+      </article>
+      <article class="contact-card">
+        <img src="images/9203_63275.svg" alt="" class="contact-card__icon">
+        <h3 class="contact-card__title">Where We Build</h3>
+        <p class="contact-card__text">Based in California. Building globally.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<footer id="footer" class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <a href="#" class="site-footer__logo-link">
+        <img src="images/05f0dddd9178482ea00445cc05fbb7a0f04250b4.png" alt="BlueQor Logo" class="site-footer__logo">
+      </a>
+      <nav class="site-footer__nav">
+        <a href="#hero">Home</a>
+        <a href="#about">Why BlueQor</a>
+        <a href="#technology">Technology</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <div class="site-footer__social">
+        <a href="https://www.linkedin.com/company/blueqor/" target="_blank" rel="noopener noreferrer">
+          <img src="images/9203_63118.svg" alt="LinkedIn">
+        </a>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="site-footer__credits">
+        <span>© 2025 BlueQor. All rights reserved.</span>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
